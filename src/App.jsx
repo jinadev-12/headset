@@ -1,14 +1,16 @@
 import React from 'react'
 import './index.css'
+import Navbar from './Components/Navbar';
+import Home from './Components/Home';
 
 
 
 
 function App() {
   return (
-    <div>
-      <h1 className="bg-blue-700">fdsfhklsdhf</h1>
-      <br />
+    <div className='overflow-y-hidden'>
+     <Navbar/>
+     <Home/>
       
     </div>
   );
